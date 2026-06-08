@@ -26,7 +26,7 @@
   "author": "Enes Cinar",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "0.6.0",
+    "@modelcontextprotocol/sdk": "1.29.0",
     "dotenv": "^16.4.7",
     "mcp-evals": "^1.0.18",
     "twitter-api-v2": "^1.18.2",
